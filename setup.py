@@ -16,7 +16,7 @@ setup(
     name='ml project',
     version='0.0.11',
     author='Vanshika',
-    author_email='vanshikatiwari866@gmail.com',
+    author_email='vanshikatiwari19@gmail.com',
     packages=find_packages(),
     install_requires=get_requirements('requirements.txt')
 
