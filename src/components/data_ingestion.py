@@ -18,7 +18,7 @@ class DataIngestion:
         self.ingestion_config=DataIngestionConfig()
 
     def initiate_data_ingestion(self):
-        logging.info("entered the data ingestion method or compon ")
+        logging.info("entered the data ingestion method or component ")
         try:
             df=pd.read_csv('notebook/data/stud.csv')
             logging.info('read the dataset as dataframe')
